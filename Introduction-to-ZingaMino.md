@@ -36,7 +36,7 @@ Also don't forget the copy the dist directory to the generated build directory b
 
 ![VS2012](https://bitbucket.org/repo/Xgkey8/images/3728130129-VS2012.PNG)
 
-A tutorial on compiling `HERE`
+A tutorial on [compiling on windows](https://github.com/sirusb/zingamino/wiki/Introduction-to-ZingaMino)
 
 # Known issues 
 * Problems in the display of the Zinga and Double Zero tiles
